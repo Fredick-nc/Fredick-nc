@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+  <title id="title">Fredick，做算法，也做产品</title>
+  <desc id="desc">三条错落的玻璃甘特条：2023 机器学习与数据建模，2024 大数据与可解释 AI，2026 桌面应用与 AI 工程指南。</desc>
+
+  <style>
+    text { font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif; fill: #05283b; }
+    .name  { font-size: 116px; font-weight: 700; letter-spacing: -4px; }
+    .line  { font-size: 40px; font-weight: 500; }
+    .year  { font-size: 36px; font-weight: 700; }
+    .phase { font-size: 36px; font-weight: 500; }
+  </style>
+
+  <defs>
+    <!-- Colour: PlanSpirit icon gradient -->
+    <linearGradient id="sky-to-mint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4fb4ea"/>
+      <stop offset="1" stop-color="#3fd69a"/>
+    </linearGradient>
+    <radialGradient id="haze">
+      <stop offset="0" stop-color="#fff" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="deep">
+      <stop offset="0" stop-color="#1b86d6" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#1b86d6" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Gantt calendar: seven day columns per week, weekend shaded -->
+    <pattern id="week" width="280" height="600" patternUnits="userSpaceOnUse">
+      <rect x="200" width="80" height="600" fill="#fff" opacity=".14"/>
+      <path d="M.5 0V600M40.5 0V600M80.5 0V600M120.5 0V600M160.5 0V600M200.5 0V600M240.5 0V600" stroke="#fff" stroke-opacity=".42"/>
+    </pattern>
+
+    <!-- Glass material -->
+    <filter id="frost" x="0" y="0" width="1200" height="600" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="9"/>
+      <feColorMatrix type="saturate" values="1.35"/>
+    </filter>
+    <filter id="lift" x="-10%" y="-40%" width="120%" height="220%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".62"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".42"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".55" stop-color="#fff" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".8"/>
+    </linearGradient>
+
+    <!-- Geometry: the last bar runs past the edge because it is still going -->
+    <rect id="bar-2023" x="72" y="276" width="600" height="80" rx="40"/>
+    <rect id="bar-2024" x="232" y="376" width="600" height="80" rx="40"/>
+    <rect id="bar-2026" x="392" y="476" width="900" height="80" rx="40"/>
+
+    <clipPath id="card"><rect width="1200" height="600" rx="44"/></clipPath>
+    <clipPath id="bars">
+      <use href="#bar-2023"/><use href="#bar-2024"/><use href="#bar-2026"/>
+    </clipPath>
+
+    <g id="scene">
+      <rect width="1200" height="600" fill="url(#sky-to-mint)"/>
+      <circle cx="900" cy="600" r="420" fill="url(#deep)"/>
+      <circle cx="250" cy="120" r="430" fill="url(#haze)"/>
+      <circle cx="1120" cy="60" r="420" fill="url(#haze)"/>
+      <rect width="1200" height="600" fill="url(#week)"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <use href="#scene"/>
+
+    <g fill="#04506e" opacity=".3" filter="url(#lift)" transform="translate(0 16)">
+      <use href="#bar-2023"/><use href="#bar-2024"/><use href="#bar-2026"/>
+    </g>
+    <g clip-path="url(#bars)">
+      <use href="#scene" filter="url(#frost)"/>
+    </g>
+    <g fill="url(#sheen)" stroke="url(#rim)" stroke-width="2">
+      <use href="#bar-2023"/><use href="#bar-2024"/><use href="#bar-2026"/>
+    </g>
+
+    <text class="name" x="66" y="152">Fredick</text>
+    <text class="line" x="72" y="216">做算法，也做产品</text>
+
+    <text class="year" x="112" y="329">2023</text><text class="phase" x="216" y="329">机器学习与数据建模</text>
+    <text class="year" x="272" y="429">2024</text><text class="phase" x="376" y="429">大数据与可解释 AI</text>
+    <text class="year" x="432" y="529">2026</text><text class="phase" x="536" y="529">桌面应用与 AI 工程指南</text>
+  </g>
+</svg>
