@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="48" viewBox="0 0 180 48" role="img" aria-label="Coffee chat">
+  <style>
+    text { font: 600 17px -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif; fill: #fff; text-anchor: middle; }
+    rect { fill: #000; }
+    @media (prefers-color-scheme: dark) { text { fill: #000; } rect { fill: #fff; } }
+  </style>
+  <rect width="180" height="48"/>
+  <text x="90" y="30">Coffee chat</text>
+</svg>

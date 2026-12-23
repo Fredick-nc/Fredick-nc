@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="270" viewBox="0 0 400 270" role="img" aria-label="Goal：和 AI 一起干活，让一个人也能把好产品从想法做到上线。">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif; fill: #000; }
+    .title { font-size: 40px; font-weight: 700; letter-spacing: -1px; }
+    .body { font-size: 27px; }
+    .paper { fill: #fff; }
+    .rule { fill: #000; }
+    @media (prefers-color-scheme: dark) {
+      text, .rule { fill: #fff; }
+      .paper { fill: #0d1117; }
+    }
+  </style>
+  <rect class="paper" width="400" height="270"/>
+  <rect class="rule" y="28" width="380" height="4"/>
+  <text class="title" x="0" y="92">Goal</text>
+  <text class="body" x="0" y="150">和 AI 一起干活，</text>
+  <text class="body" x="0" y="192">让一个人也能把好产品</text>
+  <text class="body" x="0" y="234">从想法做到上线。</text>
+</svg>
