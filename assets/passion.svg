@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="270" viewBox="0 0 400 270" role="img" aria-label="Passion：把算法带出 notebook，做成有人愿意每天打开的工具。">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="270" viewBox="0 0 400 270" role="img" aria-label="Passion：结合 AI 做全栈开发，把想法做成能上线、能商业化的产品。">
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif; fill: #000; }
     .title { font-size: 40px; font-weight: 700; letter-spacing: -1px; }
@@ -13,7 +13,7 @@
   <rect class="paper" width="400" height="270"/>
   <rect class="rule" y="28" width="380" height="4"/>
   <text class="title" x="0" y="92">Passion</text>
-  <text class="body" x="0" y="150">把算法带出 notebook，</text>
-  <text class="body" x="0" y="192">做成有人愿意每天</text>
-  <text class="body" x="0" y="234">打开的工具。</text>
+  <text class="body" x="0" y="150">结合 AI 做全栈开发，</text>
+  <text class="body" x="0" y="192">把想法做成能上线、</text>
+  <text class="body" x="0" y="234">能商业化的产品。</text>
 </svg>

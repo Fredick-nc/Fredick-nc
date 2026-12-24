@@ -1,9 +1,9 @@
-<p><img src="./assets/hero.svg" width="100%" alt="Fredick，做算法，也做产品。"></p>
+<p><img src="./assets/hero.svg" width="100%" alt="Galen，做算法，也做产品。"></p>
 
 <p>
-  <img src="./assets/passion.svg" width="274" alt="Passion：把算法带出 notebook，做成有人愿意每天打开的工具。">
+  <img src="./assets/passion.svg" width="274" alt="Passion：结合 AI 做全栈开发，把想法做成能上线、能商业化的产品。">
   <img src="./assets/design.svg" width="274" alt="Design：界面能少就少，打开就会用。数据留在用户自己手里。">
-  <img src="./assets/goal.svg" width="274" alt="Goal：和 AI 一起干活，让一个人也能把好产品从想法做到上线。">
+  <img src="./assets/goal.svg" width="274" alt="Goal：用 AI 连接生活里的各个产品，打通它们之间的渠道。">
 </p>
 
 ### Let's connect

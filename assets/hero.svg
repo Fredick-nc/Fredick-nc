@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-label="Fredick，做算法，也做产品。">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-label="Galen，做算法，也做产品。">
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif; fill: #fff; }
-    .name { font-size: 272px; font-weight: 700; letter-spacing: -12px; }
+    .name { font-size: 290px; font-weight: 700; letter-spacing: -13px; }
     .line { font-size: 46px; font-weight: 400; }
     .ongoing { animation: grow 1.6s cubic-bezier(.2, .7, .2, 1); }
     @keyframes grow { from { width: 0; } }
@@ -16,7 +16,7 @@
     <g id="scene">
       <rect width="1200" height="480" fill="#000"/>
       <rect width="1200" height="480" fill="url(#days)"/>
-      <text class="name" x="46" y="330">Fredick</text>
+      <text class="name" x="50" y="334">Galen</text>
     </g>
 
     <!-- 甘特条：最后一条伸出画面，因为还在继续 -->
